@@ -4,3 +4,6 @@
 [submodule "stemp3"]
 	path = stemp3
 	url = https://github.com/star-skelly/stemp3.git
+[submodule "defacto"]
+	path = defacto
+	url = https://github.com/star-skelly/defacto
